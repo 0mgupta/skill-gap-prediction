@@ -8,7 +8,7 @@ app.use(express.json());
 
 // IMPORTANT
 app.use(cookieParser()); 
-
+    
 app.use(cors({
     origin: (origin, callback) => {
         if (!origin || origin.startsWith("http://localhost")) {
